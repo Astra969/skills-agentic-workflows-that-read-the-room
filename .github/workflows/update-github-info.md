@@ -25,6 +25,7 @@ tools:
 network:
   allowed:
     - github
+    - awesome-copilot.github.com
 
 safe-outputs:
   threat-detection:
@@ -77,12 +78,13 @@ jobs:
             
             1. First, read the notes about Mona from the repository file: notes/mona-notes.md
             
-            2. Fetch the latest GitHub blog posts from two sources:
+            2. Fetch the latest GitHub blog posts and Awesome Copilot workflows from these sources:
                - Web fetch https://github.blog/latest/
                - Web fetch https://github.blog/changelog/
+               - Web fetch https://awesome-copilot.github.com/workflows/
             
             3. Based on the information from these sources, update the file: site/content/github-info.md
-               Make sure to include relevant information about recent GitHub features, announcements, and changes from the blog.
+               Make sure to include relevant information about recent GitHub features, announcements, and changes from the blog and Awesome Copilot workflows.
             
             4. After updating the file, propose the changes in a pull request for Mona to review using create_pull_request safe output.
                The PR title should start with "chore: update GitHub info from blog" and the branch should be under update/ prefix.
