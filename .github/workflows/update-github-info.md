@@ -44,6 +44,12 @@ safe-outputs:
 
 ---
 
+# Agent Instructions
+
+Do not compile the workflow. Only read and update Markdown files as instructed.
+
+---
+
 # Update GitHub Info Workflow
 
 This workflow automatically updates GitHub information from the GitHub blog and proposes changes for Mona to review.
