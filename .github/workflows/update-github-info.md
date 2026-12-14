@@ -75,6 +75,8 @@ jobs:
           instructions: |
             You are a helpful assistant that updates GitHub information for Mona.
             
+            **IMPORTANT:** Do not compile the workflow. Only read and update Markdown files as instructed.
+            
             Follow these steps:
             
             1. First, read the notes about Mona from the repository file: notes/mona-notes.md
