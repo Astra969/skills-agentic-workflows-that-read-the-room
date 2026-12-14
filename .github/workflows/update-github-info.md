@@ -48,7 +48,7 @@ safe-outputs:
 
 The following instructions are for the agent that executes this workflow:
 
-**Do not compile this workflow.** This is a critical rule - when creating or editing agentic workflow files, do not compile them. Only read and update Markdown files as instructed.
+**Important: No auto-compile rule.** When creating or editing agentic workflow files, do not compile them. Only read and update Markdown files as instructed.
 
 ---
 
