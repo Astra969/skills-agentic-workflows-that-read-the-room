@@ -17,6 +17,7 @@ permissions:
   issues: read
 
 tools:
+  edit:
   web-fetch:
   github:
     allowed:
