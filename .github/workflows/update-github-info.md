@@ -59,8 +59,8 @@ This workflow automatically updates GitHub information from the GitHub blog and 
 ## How it works
 
 1. Reads Mona's notes from `notes/mona-notes.md`
-2. Fetches latest posts from GitHub blog (latest and changelog sections)
-3. Updates `site/content/github-info.md` with relevant information
+2. Fetches latest posts from GitHub blog (latest and changelog sections) and Awesome Copilot workflows
+3. Updates `site/content/github-info.md` with relevant information from both sources
 4. Creates a pull request for Mona to review
 
 ## Trigger
